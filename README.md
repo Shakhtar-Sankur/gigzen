@@ -1,5 +1,7 @@
 # Gigzen — website
 
+Gigzen works in three wings: **Gigzen Mobility** (Waggle), **Gigzen Labs** (Populace) and **Gigzen Civic** (technology for cities and states). Logo files are in [`brand/`](brand/).
+
 Static site. No build step, no dependencies.
 
 **Live:** https://shakhtar-sankur.github.io/gigzen/
@@ -9,6 +11,7 @@ Static site. No build step, no dependencies.
 | `index.html` | Company site — products, directors, contact |
 | `test-report.html` | Full engineering test report, including what was *not* tested |
 | `product-sheet.html` | One-page product sheet |
+| `civic.html` | Gigzen Civic: technology for cities and states |
 | `populace.html` | Populace product page |
 | `privacy.html` | Waggle privacy policy (used by Google Play) |
 | `terms.html` | Waggle terms of service, including the content policy Play requires |

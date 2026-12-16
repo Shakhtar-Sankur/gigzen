@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gigzen — software for the people who keep cities moving</title>
-<meta name="description" content="Gigzen builds Waggle, local delivery from the shops around you on three Android apps where the rider keeps the whole fare, and Populace, a tool that tests apps with a crowd of simulated users. Bhubaneswar, India.">
+<meta name="description" content="Gigzen works in three wings. Gigzen Mobility builds Waggle, local delivery from the shops around you where the rider keeps the whole fare. Gigzen Labs builds Populace, which tests apps with a crowd of simulated users. Gigzen Civic builds open technology for cities and states. Bhubaneswar, India.">
 <meta name="theme-color" content="#1A168F">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%234F46E5'/><path fill='%23FFFFFF' d='M33.19 10 L54 20.4 L44.6 25.2 L33.66 19.6 L20.2 27 L20.2 38.5 L33.19 44.4 L44.5 38.6 L30.34 34.5 L30.5 30.9 L44.43 25.4 L54 29.8 L54 42.6 L33.5 54 L10 42.6 L10 22.5 Z'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,6 +116,7 @@ header.stuck{box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
 .brand{display:inline-flex;align-items:center;gap:11px;color:#fff;text-decoration:none;
   font:800 22px/1 var(--display);letter-spacing:-.02em}
 .brand svg{width:30px;height:30px}
+.brand svg.logo{width:auto;height:28px}
 .nav-links{margin-left:auto;display:flex;align-items:center;gap:26px}
 .nav-links a{color:var(--on-band);text-decoration:none;font-size:15px;font-weight:500}
 .nav-links a:hover{color:#fff}
@@ -196,6 +197,9 @@ header.stuck{box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
 .facts span{padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);
   font-size:14px;font-weight:500;color:var(--ink)}
 .product .go{margin-top:auto}
+.product.wide{grid-column:1/-1}
+.civic-shot{padding:0;overflow:hidden;min-height:0}
+.civic-shot img{display:block;width:100%;height:auto;max-height:380px;object-fit:cover;border-radius:22px;position:relative}
 @media(max-width:900px){.products{grid-template-columns:1fr}}
 
 /* ── how we work: picture left, big pink numbers right ───────────────── */
@@ -281,20 +285,14 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
 
 <header id="top">
   <div class="wrap nav">
-    <a class="brand" href="#top">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="14" fill="#4F46E5"/>
-        <path fill="#fff" d="M33.19 10 L54 20.4 L44.6 25.2 L33.66 19.6 L20.2 27 L20.2 38.5 L33.19 44.4 L44.5 38.6 L30.34 34.5 L30.5 30.9 L44.43 25.4 L54 29.8 L54 42.6 L33.5 54 L10 42.6 L10 22.5 Z"/>
-      </svg>
-      Gigzen
-    </a>
+    <a class="brand" href="#top"><svg class="logo" viewBox="46 91 4628 1023" role="img" aria-label="Gigzen"><path fill="currentColor" transform="translate(0 60) scale(15.625)" d="M33.19 2 L60.1 14.82 L48.54 20.68 L33.66 13.4 L16.25 23.06 L15.14 23.85 L15.14 40.15 L33.19 47.91 L49.02 39.84 L49.34 38.73 L48.54 38.25 L30.34 33.66 L30.5 30.97 L44.43 24.01 L61.05 29.86 L61.05 46.64 L33.5 62 L2.95 46.64 L2.95 17.51 L33.03 2.16 Z"/><g fill="currentColor"><path transform="translate(1318.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(1981.0 900) scale(1 -1)" d="M105 0V543H244V0ZM29 439V543H244V439Z"/><path transform="translate(2286.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(2949.0 900) scale(1 -1)" d="M44 0V110L312 432V416L291 444L308 436H43V543H457V433L189 111V126L211 98L194 107H468V0Z"/><path transform="translate(3426.0 900) scale(1 -1)" d="M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z"/><path transform="translate(4026.0 900) scale(1 -1)" d="M79 0V543H189V310H179Q179 393 201.0 448.5Q223 504 266.5 532.0Q310 560 375 560H381Q478 560 528.0 497.5Q578 435 578 311V0H439V323Q439 373 410.5 404.0Q382 435 332 435Q281 435 249.5 403.5Q218 372 218 319V0Z"/></g><polygon fill="#8F8AFF" points="2136.5,118.6 2225.5,161.3 2225.5,271.7 2136.5,314.4 2047.5,271.7 2047.5,161.3"/></svg></a>
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
     <nav class="nav-links" id="nav-links">
-      <a href="#products">Products</a>
+      <a href="#wings">Wings</a>
       <a href="#mission">How we work</a>
-      <a href="#promises">Promises</a>
+      <a href="civic.html">Civic</a>
       <a href="#company">Company</a>
       <a href="test-report.html">Test report</a>
       <a class="btn btn-pink" href="#contact">Contact us</a>
@@ -311,12 +309,14 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
         <div>
           <p class="loc rv">Bhubaneswar, Odisha · India</p>
           <h1 class="rv">Software for the people who keep cities <span class="pk">moving.</span></h1>
-          <p class="lede rv">Waggle is local delivery from the shops around you: three apps on one
-            network, a code at both ends, and the rider keeps the whole fare. Populace tests apps with a crowd of simulated users, so the bugs that need two
-            people are found before real people find them.</p>
+          <p class="lede rv">Gigzen works in three wings. <b>Gigzen Mobility</b> builds Waggle, local
+            delivery from the shops around you where the rider keeps the whole fare. <b>Gigzen Labs</b>
+            builds Populace, which tests apps with a crowd of simulated users. <b>Gigzen Civic</b> builds
+            open technology for cities and states, starting with Kolkata.</p>
           <div class="cta rv">
             <a class="btn btn-pink" href="waggle.html">See Waggle</a>
             <a class="btn btn-line" href="https://shakhtar-sankur.github.io/populace/" rel="noreferrer">See Populace</a>
+            <a class="btn btn-line" href="civic.html">See Civic</a>
           </div>
         </div>
         <div class="hero-art rv" aria-hidden="false">
@@ -338,20 +338,20 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
     </div>
   </section>
 
-  <!-- ── products ───────────────────────────────────────────────────── -->
-  <section id="products">
+  <!-- ── wings ──────────────────────────────────────────────────────── -->
+  <section id="wings">
     <div class="wrap">
       <div class="head rv">
-        <span class="eyebrow">Products</span>
-        <h2>Two products.<br>One <span class="pk">problem.</span></h2>
-        <p>A neighbourhood shop, the person ordering from it and the rider carrying the order each
-          see only their own piece of a delivery. Waggle puts all three on one network. Populace
-          checks it holds up when many of them use it at once.</p>
+        <span class="eyebrow">Wings</span>
+        <h2>One company.<br>Three <span class="pk">wings.</span></h2>
+        <p>Gigzen Mobility moves goods across a neighbourhood. Gigzen Labs builds the tools that
+          prove our software works. Gigzen Civic builds open technology for cities and states.
+          One standard runs through all three: software that is tested, and a public record of what was.</p>
       </div>
 
       <div class="products">
         <article class="product rv">
-          <span class="kind">Product 01 · Three Android apps</span>
+          <span class="kind">Gigzen Mobility · Three Android apps</span>
           <h3>Waggle</h3>
           <p>Local delivery on one network. Customers order from the shops around them or send a
             parcel across town; shops turn each order into a delivery in one tap; verified riders
@@ -376,7 +376,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
         </article>
 
         <article class="product rv">
-          <span class="kind">Product 02 · Developer tool</span>
+          <span class="kind">Gigzen Labs · Developer tool</span>
           <h3>Populace</h3>
           <p>Fills your app with simulated people who sign up, move, post and message through
             your real API, all at once. Then it tells you what broke and why. Free and open
@@ -399,6 +399,25 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <span>Windows app &amp; CLI</span><span>Free, open source</span>
           </div>
           <a class="go" href="https://shakhtar-sankur.github.io/populace/" rel="noreferrer">See Populace
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+        <article class="product wide rv">
+          <span class="kind">Gigzen Civic · Technology for cities and states</span>
+          <h3>Civic</h3>
+          <p>Open tools for the city, built from public data and satellite measurements and checked
+            against independent records: a digital twin of Kolkata's buildings, lanes and wards; flood,
+            waterlogging and ground-sinking models; and maps of the city's history and heritage. Built for
+            Kolkata and Paschimbanga, free and open source. None of them is an official forecast or warning.</p>
+          <div class="stage civic-shot">
+            <div class="orb" aria-hidden="true"></div>
+            <img src="img/civic-mohanagar.jpg" width="1600" height="768" loading="lazy"
+              alt="Mohanagar: Kolkata's buildings in 3D along the Hooghly river.">
+          </div>
+          <div class="facts">
+            <span>Digital twin of Kolkata</span><span>Flood and waterlogging models</span>
+            <span>Ground motion from space</span><span>Heritage maps</span><span>Free, open source</span>
+          </div>
+          <a class="go" href="civic.html">See Gigzen Civic
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
         </article>
       </div>
@@ -516,6 +535,10 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
         <div class="ev rv"><time>13 September 2026</time>
           <p>Populace runs against a hosted backend for the first time: eight simulated people,
             895 API calls, no failures.</p></div>
+        <div class="ev rv"><time>December 2026</time>
+          <p>Gigzen organises its work into three wings: <strong>Gigzen Mobility</strong> for Waggle,
+            <strong>Gigzen Labs</strong> for Populace, and <strong>Gigzen Civic</strong> for technology
+            for cities and states.</p></div>
       </div>
     </div>
   </section>
@@ -528,8 +551,8 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
         <h2>Small, on <span class="pk">purpose.</span></h2>
         <p>Gigzen is a software company in Bhubaneswar. We ship few things, build
           our own tools, and say plainly what our software does and doesn't do yet.</p>
-        <p>There are no product divisions. One of us runs the business, the other runs
-          engineering, across everything we make.</p>
+        <p>Our work is organised in three wings: Gigzen Mobility, Gigzen Labs and Gigzen Civic.
+          One of us runs the business, the other runs engineering, across all three.</p>
       </div>
       <div class="people">
         <article class="person rv">
@@ -560,8 +583,8 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
       <div>
         <span class="eyebrow rv">Contact</span>
         <h2 class="rv">Work with <span class="pk">us.</span></h2>
-        <p class="lede rv">Building something many people use at once, or want help testing it
-          with Populace? Tell us about it.</p>
+        <p class="lede rv">Building something many people use at once, want help testing it with
+          Populace, or working on a service for a city or a state? Tell us about it.</p>
         <div class="cta rv">
           <a class="btn btn-pink" href="mailto:sankur.kundu.tw@gmail.com">Get in touch</a>
           <a class="btn btn-line" href="product-sheet.html">Product sheet</a>
@@ -576,16 +599,14 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="#top">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#4F46E5"/><path fill="#fff" d="M33.19 10 L54 20.4 L44.6 25.2 L33.66 19.6 L20.2 27 L20.2 38.5 L33.19 44.4 L44.5 38.6 L30.34 34.5 L30.5 30.9 L44.43 25.4 L54 29.8 L54 42.6 L33.5 54 L10 42.6 L10 22.5 Z"/></svg>
-          Gigzen
-        </a>
+        <a class="brand" href="#top"><svg class="logo" viewBox="46 91 4628 1023" role="img" aria-label="Gigzen"><path fill="currentColor" transform="translate(0 60) scale(15.625)" d="M33.19 2 L60.1 14.82 L48.54 20.68 L33.66 13.4 L16.25 23.06 L15.14 23.85 L15.14 40.15 L33.19 47.91 L49.02 39.84 L49.34 38.73 L48.54 38.25 L30.34 33.66 L30.5 30.97 L44.43 24.01 L61.05 29.86 L61.05 46.64 L33.5 62 L2.95 46.64 L2.95 17.51 L33.03 2.16 Z"/><g fill="currentColor"><path transform="translate(1318.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(1981.0 900) scale(1 -1)" d="M105 0V543H244V0ZM29 439V543H244V439Z"/><path transform="translate(2286.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(2949.0 900) scale(1 -1)" d="M44 0V110L312 432V416L291 444L308 436H43V543H457V433L189 111V126L211 98L194 107H468V0Z"/><path transform="translate(3426.0 900) scale(1 -1)" d="M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z"/><path transform="translate(4026.0 900) scale(1 -1)" d="M79 0V543H189V310H179Q179 393 201.0 448.5Q223 504 266.5 532.0Q310 560 375 560H381Q478 560 528.0 497.5Q578 435 578 311V0H439V323Q439 373 410.5 404.0Q382 435 332 435Q281 435 249.5 403.5Q218 372 218 319V0Z"/></g><polygon fill="#8F8AFF" points="2136.5,118.6 2225.5,161.3 2225.5,271.7 2136.5,314.4 2047.5,271.7 2047.5,161.3"/></svg></a>
         <small>Gigzen<br>Bhubaneswar, Odisha, India</small>
       </div>
       <div>
-        <h4>Products</h4>
-        <a href="waggle.html">Waggle</a>
-        <a href="https://shakhtar-sankur.github.io/populace/" rel="noreferrer">Populace</a>
+        <h4>Wings</h4>
+        <a href="waggle.html">Mobility · Waggle</a>
+        <a href="https://shakhtar-sankur.github.io/populace/" rel="noreferrer">Labs · Populace</a>
+        <a href="civic.html">Civic</a>
       </div>
       <div>
         <h4>Company</h4>
@@ -600,7 +621,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
         <a href="delete-account.html">Delete account</a>
       </div>
     </div>
-    <p class="legal">© 2026 Gigzen · Photographs from Pexels. The people pictured are not Waggle users.</p>
+    <p class="legal">© 2026 Gigzen · Photographs from Pexels. The people pictured are not Waggle users. The Kolkata view is from Mohanagar.</p>
   </div>
 </footer>
 
