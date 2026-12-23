@@ -12,10 +12,11 @@ Motion: `fx.css` + `fx.js` add the scroll progress bar, word-by-word headlines, 
 
 | File | Page |
 |---|---|
-| `index.html` | Company site — products, directors, contact |
+| `index.html` | Group site: divisions, approach, leadership, contact |
 | `test-report.html` | Full engineering test report, including what was *not* tested |
 | `product-sheet.html` | One-page product sheet |
-| `civic.html` | Gigzen Civic: technology for cities and states |
+| `civic.html` | Redirect to the Gigzen Civic site |
+| `waggle.html` | Redirect to the Gigzen Mobility site (the APK files stay here; the Mobility site links to them) |
 | `populace.html` | Populace product page |
 | `privacy.html` | Waggle privacy policy (used by Google Play) |
 | `terms.html` | Waggle terms of service, including the content policy Play requires |
@@ -23,9 +24,15 @@ Motion: `fx.css` + `fx.js` add the scroll progress bar, word-by-word headlines, 
 
 Hosted with GitHub Pages from the `main` branch, root folder.
 
-## The other two properties
+## The Gigzen sites
 
-| Product | Site | Repository |
-|---|---|---|
-| Waggle | https://shakhtar-sankur.github.io/gigzen/waggle.html | [waggle](https://github.com/Shakhtar-Sankur/waggle) |
-| Populace | https://shakhtar-sankur.github.io/populace/ | [populace](https://github.com/Shakhtar-Sankur/populace) |
+Each division has its own site and its own design; all four share the Gigzen logo and the group bar at the top.
+
+| Site | Address | Repository | Design |
+|---|---|---|---|
+| Gigzen Group | https://shakhtar-sankur.github.io/gigzen/ | gigzen | Navy, indigo and cyan · Sora |
+| Gigzen Mobility · Waggle | https://shakhtar-sankur.github.io/gigzen-mobility/ | [gigzen-mobility](https://github.com/Shakhtar-Sankur/gigzen-mobility) | Black and lime · Plus Jakarta Sans |
+| Gigzen Labs · Populace | https://shakhtar-sankur.github.io/populace/ | [populace](https://github.com/Shakhtar-Sankur/populace) (`docs/`) | Graphite and emerald · IBM Plex Sans |
+| Gigzen Civic | https://shakhtar-sankur.github.io/gigzen-civic/ | [gigzen-civic](https://github.com/Shakhtar-Sankur/gigzen-civic) | Teal and saffron · Fraunces |
+
+The original open-source Waggle rider app lives in [waggle](https://github.com/Shakhtar-Sankur/waggle).
