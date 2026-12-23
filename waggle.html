@@ -227,6 +227,7 @@ footer{background:#000;color:var(--on-black);padding:64px 0 36px}
 .appdl .btn{margin-top:16px}
 .appdl .hash{margin-top:14px}
 </style>
+<link rel="stylesheet" href="fx.css">
 </head>
 <body>
 <a class="skip" href="#why">Skip to content</a>
@@ -252,7 +253,7 @@ footer{background:#000;color:var(--on-black);padding:64px 0 36px}
 <main id="top">
 
   <!-- ── hero ───────────────────────────────────────────────────────── -->
-  <section class="hero">
+  <section class="hero" data-fx-bgdrift>
     <span role="img" aria-label="A delivery rider on a scooter in a busy street." style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span>
     <div class="wrap"><div class="hero-copy">
       <h1 class="rv">One delivery. Three apps.</h1>
@@ -381,7 +382,7 @@ footer{background:#000;color:var(--on-black);padding:64px 0 36px}
   <!-- ── download ───────────────────────────────────────────────────── -->
   <section id="download" class="dl">
     <div class="dl-grid">
-      <div class="dl-photo" role="img" aria-label="A delivery rider sitting on his motorcycle, smiling as he checks his phone."></div>
+      <div class="dl-photo" data-fx-bgdrift="x" role="img" aria-label="A delivery rider sitting on his motorcycle, smiling as he checks his phone."></div>
       <div class="dl-body">
         <h2 class="rv">Install them on your phone</h2>
         <p class="lead rv">The three apps are in closed testing and aren't on Google Play yet. You can install
@@ -487,5 +488,6 @@ footer{background:#000;color:var(--on-black);padding:64px 0 36px}
 
 })();
 </script>
+<script src="fx.js" defer></script>
 </body>
 </html>

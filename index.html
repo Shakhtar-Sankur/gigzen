@@ -279,6 +279,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   .js .rv{opacity:1;transform:none;transition:none}
 }
 </style>
+<link rel="stylesheet" href="fx.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -319,10 +320,10 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <a class="btn btn-line" href="civic.html">See Civic</a>
           </div>
         </div>
-        <div class="hero-art rv" aria-hidden="false">
+        <div class="hero-art rv" aria-hidden="false" data-fx-route>
           <div class="blob" aria-hidden="true"></div>
           <div class="orb hero-ring" aria-hidden="true"></div>
-          <img class="hero-photo" src="img/mumbai-night.jpg" width="1600" height="2133"
+          <img class="hero-photo" data-fx-drift src="img/mumbai-night.jpg" width="1600" height="2133"
                alt="Chhatrapati Shivaji Terminus in Mumbai at night, with light trails from passing traffic.">
           <span class="chip c1"><i></i>Three apps, one network</span>
           <span class="chip c2"><i></i>The whole fare to the rider</span>
@@ -350,13 +351,13 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
       </div>
 
       <div class="products">
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Gigzen Mobility · Three Android apps</span>
           <h3>Waggle</h3>
           <p>Local delivery on one network. Customers order from the shops around them or send a
             parcel across town; shops turn each order into a delivery in one tap; verified riders
             carry it, with a code at pickup and at the door. The rider keeps the whole fare.</p>
-          <div class="stage">
+          <div class="stage" data-fx-screens>
             <div class="orb" aria-hidden="true"></div>
             <div class="phones">
               <img src="shots/waggle-gig-home.jpg" width="780" height="1646" loading="lazy"
@@ -375,7 +376,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
         </article>
 
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Gigzen Labs · Developer tool</span>
           <h3>Populace</h3>
           <p>Fills your app with simulated people who sign up, move, post and message through
@@ -401,14 +402,14 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
           <a class="go" href="https://shakhtar-sankur.github.io/populace/" rel="noreferrer">See Populace
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
         </article>
-        <article class="product wide rv">
+        <article class="product wide rv" data-fx-tilt>
           <span class="kind">Gigzen Civic · Technology for cities and states</span>
           <h3>Civic</h3>
           <p>Open tools for the city, built from public data and satellite measurements and checked
             against independent records: a digital twin of Kolkata's buildings, lanes and wards; flood,
             waterlogging and ground-sinking models; and maps of the city's history and heritage. Built for
             Kolkata and Paschimbanga, free and open source. None of them is an official forecast or warning.</p>
-          <div class="stage civic-shot">
+          <div class="stage civic-shot" data-fx-frame>
             <div class="orb" aria-hidden="true"></div>
             <img src="img/civic-mohanagar.jpg" width="1600" height="768" loading="lazy"
               alt="Mohanagar: Kolkata's buildings in 3D along the Hooghly river.">
@@ -428,7 +429,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   <section id="mission" class="band">
     <div class="wrap split">
       <div class="split-art rv">
-        <img src="img/rider-phone.jpg" width="1600" height="1067" loading="lazy"
+        <img data-fx-drift src="img/rider-phone.jpg" width="1600" height="1067" loading="lazy"
              alt="A delivery rider sitting on his motorcycle, smiling as he checks his phone.">
         <div class="orb" aria-hidden="true"></div>
       </div>
@@ -465,7 +466,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
           right-to-left included. Waggle Gig grew out of it, and the original stays public on
           <a href="https://github.com/Shakhtar-Sankur/waggle" rel="noreferrer">GitHub</a>.</p>
       </div>
-      <div class="langs rv" id="langs" aria-label="Languages the open-source Waggle app is available in"></div>
+      <div class="langs rv" id="langs" data-fx-pop aria-label="Languages the open-source Waggle app is available in"></div>
     </div>
   </section>
 
@@ -504,7 +505,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   </section>
 
   <!-- ── history ────────────────────────────────────────────────────── -->
-  <section id="milestones">
+  <section id="milestones" data-fx-time>
     <div class="wrap">
       <div class="head rv">
         <span class="eyebrow">History</span>
@@ -698,5 +699,6 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   }
 })();
 </script>
+<script src="fx.js" defer></script>
 </body>
 </html>

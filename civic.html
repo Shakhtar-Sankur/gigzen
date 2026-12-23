@@ -286,6 +286,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   .js .rv{opacity:1;transform:none;transition:none}
 }
 </style>
+<link rel="stylesheet" href="fx.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -324,7 +325,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
           <a class="btn btn-line" href="https://shakhtar-sankur.github.io/Mohanagar/" rel="noreferrer">Open Mohanagar</a>
         </div>
       </div>
-      <div class="civic-photo rv">
+      <div class="civic-photo rv" data-fx-frame>
         <img src="img/civic-mohanagar.jpg" width="1600" height="768"
           alt="Mohanagar: Kolkata's buildings in 3D along the Hooghly river.">
       </div>
@@ -341,7 +342,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
           is a forecast or an official warning: they are planning tools, tested in public.</p>
       </div>
       <div class="products">
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Digital twin</span>
           <h3>Mohanagar</h3>
           <p>Every mapped building, lane and ward of Kolkata as one model, with simulations that run on an ordinary laptop. Fire Reach asks whether a fire engine can reach every building; Wards maps all 144 wards and 16 boroughs in English and Bengali; Ground Motion shows where the ground is moving.</p>
@@ -353,7 +354,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </article>
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Flood model</span>
           <h3>Surakkha</h3>
           <p>Where Kolkata floods, how deep, for how long, and which buildings help can still reach, built from free satellite data. The storm of 22&ndash;23 September 2025 has been rebuilt and tested against the places reported flooded: the model finds central Kolkata's flooding, but not yet the south-east's.</p>
@@ -363,7 +364,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </article>
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Waterlogging risk</span>
           <h3>Jol Jomeche</h3>
           <p>Which streets fill with water when it rains hard, and from how much rain: a risk map of every street in Kolkata, built from 48 simulated storms on a GPU. It will be tested against the streets reported waterlogged in the 2027 monsoon, by a test written down in advance.</p>
@@ -373,7 +374,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </article>
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Ground motion</span>
           <h3>Abanamon</h3>
           <p>Is the ground under Kolkata sinking, and under which buildings? A map of vertical ground motion for 2017&ndash;2026, measured from satellite radar, joined to every building and summarised for each of the 144 wards.</p>
@@ -383,7 +384,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </article>
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">City history</span>
           <h3>Sekaler Kolkata</h3>
           <p>Kolkata from 1756 to 1912: old maps of the city laid over today's streets, with a slider to move through the years.</p>
@@ -395,7 +396,7 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </article>
-        <article class="product rv">
+        <article class="product rv" data-fx-tilt>
           <span class="kind">Heritage archive</span>
           <h3>Thakur Dekha</h3>
           <p>Kolkata's Durga Puja pandals, 3D-scanned from phone videos and kept on an open map long after Dashami. The scanning pipeline, viewer and filming guide are ready; the first real scans will be made at Durga Puja 2027.</p>
@@ -554,5 +555,6 @@ footer{background:var(--band-deep);color:var(--on-band);padding:56px 0 34px}
   }
 })();
 </script>
+<script src="fx.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,73 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   Gigzen — motion layer, used with fx.js on the home, Civic and Waggle pages.
+
+   Everything here is decoration. Without fx.js nothing in this file applies
+   (every rule hangs off a class the script adds), so the pages keep their
+   layout and all of their text. Reduced-motion and data-saver visitors get
+   the still page.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* reading progress: a thin bar along the top edge */
+.fx-bar{position:fixed;left:0;top:0;z-index:100;width:100%;height:3px;pointer-events:none;
+  transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,var(--pink,#FF4FAE),var(--brand,var(--accent,#4F46E5)))}
+
+/* headlines arrive word by word */
+.fx-words .w{display:inline-block;opacity:0;transform:translateY(.5em);filter:blur(6px);
+  transition:opacity .6s ease,transform .75s cubic-bezier(.2,.7,.2,1),filter .6s ease;
+  transition-delay:calc(var(--i,0) * 55ms)}
+.fx-words.on .w{opacity:1;transform:none;filter:none}
+
+/* photographs drift slowly inside their frames */
+.fx-drift{animation:fx-drift 26s ease-in-out infinite alternate}
+@keyframes fx-drift{from{object-position:38% 36%}to{object-position:62% 64%}}
+.fx-bgdrift{animation:fx-bgdrift 30s ease-in-out infinite alternate}
+@keyframes fx-bgdrift{from{background-position:46% 30%}to{background-position:54% 48%}}
+.fx-bgdrift-x{animation:fx-bgdrift-x 30s ease-in-out infinite alternate}
+@keyframes fx-bgdrift-x{from{background-position:34% center}to{background-position:52% center}}
+
+/* framed pictures: a slow push-in, and a closer look on hover */
+.fx-frame{overflow:hidden;border-radius:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.fx-frame img{box-shadow:none !important;animation:fx-push 24s ease-in-out infinite alternate;
+  transition:scale 1.1s cubic-bezier(.2,.7,.2,1)}
+@keyframes fx-push{from{transform:scale(1)}to{transform:scale(1.07)}}
+.fx-frame:hover img{scale:1.04}
+
+/* the delivery route over the hero photograph */
+.fx-route{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
+.fx-route .base{fill:none;stroke:rgba(255,255,255,.55);stroke-width:2;stroke-dasharray:2 7;stroke-linecap:round}
+.fx-route .draw{fill:none;stroke:var(--pink,#FF4FAE);stroke-width:3;stroke-linecap:round;
+  stroke-dasharray:1;stroke-dashoffset:1;animation:fx-draw 2.6s .6s cubic-bezier(.6,.1,.2,1) forwards;
+  filter:drop-shadow(0 0 6px rgba(255,79,174,.8))}
+@keyframes fx-draw{to{stroke-dashoffset:0}}
+.fx-route .pin{fill:#fff;stroke:var(--pink,#FF4FAE);stroke-width:2}
+.fx-route .rider{fill:#fff;filter:drop-shadow(0 0 5px #fff)}
+.hero-art .chip{z-index:3}
+
+/* phone screens change like a short product demo */
+.fx-swap{transition:opacity .35s ease}
+.fx-swap.out{opacity:0}
+
+/* cards lean towards the pointer, with a soft light on them */
+.fx-tilt{transform-style:preserve-3d;will-change:transform}
+.fx-tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),transparent 45%);
+  transition:opacity .3s;z-index:3;mix-blend-mode:soft-light}
+.fx-tilt.lit::after{opacity:1}
+
+/* the history line draws itself as you scroll, lighting each date */
+.fx-time .time::before{transform-origin:top;transform:scaleY(var(--p,0))}
+.fx-time .ev::before{transition:background .35s,box-shadow .35s}
+.fx-time .ev.lit::before{background:var(--pink-ink,#C8156F);box-shadow:0 0 0 6px rgba(200,21,111,.15)}
+
+/* language chips pop in one after another */
+.fx-pop span{opacity:0;transform:scale(.85);transition:opacity .4s ease,transform .5s cubic-bezier(.3,1.5,.5,1);
+  transition-delay:calc(var(--i,0) * 22ms)}
+.fx-pop.on span{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .fx-words .w,.fx-pop span{opacity:1;transform:none;filter:none;transition:none}
+  .fx-drift,.fx-bgdrift,.fx-bgdrift-x,.fx-frame img,.fx-route .draw{animation:none}
+  .fx-route .draw{stroke-dashoffset:0}
+  .fx-bar{display:none}
+}
