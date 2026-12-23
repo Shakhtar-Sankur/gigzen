@@ -96,11 +96,9 @@
       '<path class="draw" d="' + d + '" pathLength="1" vector-effect="non-scaling-stroke"/>' +
       '<circle class="pin" cx="12" cy="21" r="1.6" vector-effect="non-scaling-stroke"/>' +
       '<circle class="pin" cx="92" cy="80" r="1.6" vector-effect="non-scaling-stroke"/>' +
-      '<circle class="rider" r="1.3"><animateMotion dur="7s" begin="3.2s" repeatCount="indefinite" ' +
+      '<circle class="rider" r="1.3" opacity="0"><set attributeName="opacity" to="1" begin="3.2s"/><animateMotion dur="7s" begin="3.2s" repeatCount="indefinite" ' +
       'keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .25 1"><mpath href="#fx-path"/></animateMotion></circle>';
     art.appendChild(svg);
-    var c = svg.querySelector(".rider");
-    c.setAttribute("cx", "-50");   // hidden until it starts moving
     // pause the rider while the hero is off screen
     if (IO) new IntersectionObserver(function (es) {
       es.forEach(function (e) { e.isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations(); });
