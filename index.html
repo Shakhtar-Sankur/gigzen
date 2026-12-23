@@ -38,7 +38,7 @@
   <!-- hero: the picture is the slot for a video -->
   <section class="hero">
     <div class="hero-media" aria-hidden="true">
-      <img data-fx-drift src="img/mumbai-night.jpg" width="1600" height="2133" alt="">
+      <video muted loop playsinline preload="none" poster="v/city-night.jpg" data-fx-src="v/city-night.mp4" aria-hidden="true"></video>
     </div>
     <div class="hero-route" data-fx-route aria-hidden="true"></div>
     <div class="wrap">
@@ -141,12 +141,25 @@
     </div>
   </section>
 
+  <!-- the network, in three clips -->
+  <section class="reel-sec navy" aria-labelledby="reel-title">
+    <div class="wrap reel-head">
+      <span class="eyebrow rv">One network</span>
+      <h2 class="rv" id="reel-title">Shops, customers and riders on one <span class="hl">platform.</span></h2>
+    </div>
+    <div class="reel">
+      <figure><video muted loop playsinline preload="none" poster="v/market.jpg" data-fx-src="v/market.mp4" aria-hidden="true"></video><figcaption><small>Waggle Business</small><b>Neighbourhood shops</b><span>Turn every order into a delivery in one tap, and pay riders directly.</span></figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="v/phone-night.jpg" data-fx-src="v/phone-night.mp4" aria-hidden="true"></video><figcaption><small>Waggle</small><b>Customers</b><span>Order from the shops nearby or send a parcel across town, and follow it to the door.</span></figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="v/courier-truck.jpg" data-fx-src="v/courier-truck.mp4" aria-hidden="true"></video><figcaption><small>Waggle Gig</small><b>Riders</b><span>Verified before the first delivery, paid the full fare, with a code at pickup and at the door.</span></figcaption></figure>
+    </div>
+    <p class="wrap reel-note">Stock footage. The people shown are not Waggle users.</p>
+  </section>
+
   <!-- approach -->
   <section id="approach" class="navy">
     <div class="wrap split">
       <div class="split-art rv">
-        <img data-fx-drift src="img/rider-phone.jpg" width="1600" height="1067" loading="lazy"
-             alt="A delivery rider sitting on his motorcycle, smiling as he checks his phone.">
+        <video muted loop playsinline preload="none" poster="v/rider-address.jpg" data-fx-src="v/rider-address.mp4" aria-hidden="true"></video>
       </div>
       <div>
         <span class="eyebrow rv">Our approach</span>
@@ -296,6 +309,7 @@
 
   <!-- contact -->
   <section id="contact" class="navy contact">
+    <div class="bgvid"><video muted loop playsinline preload="none" poster="v/street-night.jpg" data-fx-src="v/street-night.mp4" aria-hidden="true"></video></div>
     <div class="wrap">
       <span class="eyebrow rv">Contact</span>
       <h2 class="rv">Partner with <span class="hl">Gigzen.</span></h2>
@@ -339,7 +353,7 @@
         <a href="delete-account.html">Delete account</a>
       </div>
     </div>
-    <p class="legal">© 2026 Gigzen · Photographs from Pexels. The people pictured are not Waggle users. The Kolkata view is from Mohanagar.</p>
+    <p class="legal">© 2026 Gigzen · Photographs from Pexels and video from Mixkit, both under free licences. The people pictured are not Waggle users. The Kolkata view is from Mohanagar.</p>
   </div>
 </footer>
 

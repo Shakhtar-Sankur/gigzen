@@ -212,6 +212,35 @@
     setTimeout(function () { box.classList.add("on"); }, 4000);
   }
 
-  function boot() { bar(); words(); pictures(); route(); parallax(); screens(); tilt(); timeline(); pop(); }
+  /* 10. video. Clips are muted, short and compressed (under 1 MB each). A clip
+     loads only when it comes near the screen, plays only while visible, and
+     never loads for reduced motion, data saver or a 2G connection: those
+     visitors keep the poster frame. */
+  function videos() {
+    var vs = $$("video[data-fx-src]");
+    if (!vs.length) return;
+    var slow = /(^|-)2g$/.test(conn.effectiveType || "");
+    if (still || slow) return;
+    function load(v) {
+      if (v.src) return;
+      v.muted = true; v.setAttribute("muted", ""); v.playsInline = true;
+      v.src = v.getAttribute("data-fx-src");
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    }
+    if (!IO) { vs.forEach(load); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) { load(v); if (v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+        else if (v.src) v.pause();
+      });
+    }, { rootMargin: "200px 0px" });
+    vs.forEach(function (v) { io.observe(v); });
+    document.addEventListener("visibilitychange", function () {
+      vs.forEach(function (v) { if (document.hidden && v.src) v.pause(); });
+    });
+  }
+
+  function boot() { bar(); words(); pictures(); route(); parallax(); screens(); tilt(); timeline(); pop(); videos(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
