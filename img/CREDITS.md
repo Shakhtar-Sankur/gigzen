@@ -25,11 +25,10 @@ site should say or imply they are.
 
 | File | Mixkit clip |
 |---|---|
-| v/city-night.mp4 | https://mixkit.co/free-stock-video/aerial-view-of-city-traffic-at-night-11/ |
 | v/market.mp4 | https://mixkit.co/free-stock-video/market-shoppers-992/ |
 | v/phone-night.mp4 | https://mixkit.co/free-stock-video/hands-texting-on-a-mobile-phone-at-night-14669/ |
 | v/courier-truck.mp4 | https://mixkit.co/free-stock-video/courier-worker-preparing-boxes-on-a-loading-truck-31346/ |
 | v/rider-address.mp4 | https://mixkit.co/free-stock-video/delivery-man-looking-for-an-address-on-the-street-31136/ |
-| v/street-night.mp4 | https://mixkit.co/free-stock-video/city-street-traffic-by-night-6754/ |
-| v/office.mp4 | https://mixkit.co/free-stock-video/busy-office-space-918/ |
-| v/door-delivery.mp4 (Mobility site) | https://mixkit.co/free-stock-video/delivering-a-package-to-the-door-of-a-house-31155/ |
+| v/g-hero.mp4 | https://mixkit.co/free-stock-video/movement-in-a-city-at-night-in-an-aerial-shot-42343/ |
+| v/g-proof.mp4 | https://mixkit.co/free-stock-video/open-office-space-914/ |
+| v/g-close.mp4 | https://mixkit.co/free-stock-video/avenue-of-a-big-city-at-night-from-the-heights-49876/ |

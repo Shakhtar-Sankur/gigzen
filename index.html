@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="gz.css">
 <link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="gz-bold.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,12 +40,12 @@
   <!-- hero: the picture is the slot for a video -->
   <section class="hero">
     <div class="hero-media" aria-hidden="true">
-      <video muted loop playsinline preload="none" poster="v/city-night.jpg" data-fx-src="v/city-night.mp4" aria-hidden="true"></video>
+      <video autoplay muted loop playsinline preload="auto" poster="v/g-hero.jpg" aria-hidden="true"><source src="v/g-hero.mp4" type="video/mp4"></video>
     </div>
     <div class="hero-route" data-fx-route aria-hidden="true"></div>
     <div class="wrap">
       <span class="eyebrow rv">Headquartered in Bhubaneswar, India</span>
-      <h1 class="rv">Technology that keeps cities <span class="hl">moving.</span></h1>
+      <h1 aria-label="Technology that keeps cities moving."><span class="ln"><span>Technology</span></span><span class="ln"><span>that keeps cities</span></span><span class="ln"><span class="hl">moving.</span></span></h1>
       <p class="lede rv">Gigzen designs, builds and tests software for urban mobility, software quality
         and public infrastructure. Three divisions. One engineering standard.</p>
       <div class="cta rv">
@@ -63,11 +64,29 @@
 
   <!-- key figures -->
   <section class="figures" aria-label="Key figures">
+    <div class="wrap"><p class="gz-lede">Three divisions. One engineering standard. <span class="hl">Every test published.</span></p></div>
     <div class="wrap figs">
       <div class="fig rv"><b data-count="3">3</b><span>divisions: mobility, software quality and civic technology</span></div>
       <div class="fig rv"><b data-count="3">3</b><span>connected apps on one delivery platform</span></div>
       <div class="fig rv"><b data-count="150">150</b><span>attacks on the database rules in testing, all blocked</span></div>
       <div class="fig rv"><b data-count="43">43</b><span>languages in the open-source Waggle app</span></div>
+    </div>
+  </section>
+
+  <!-- proof band -->
+  <section class="gz-proof" aria-labelledby="proof-title">
+    <div class="bg"><video muted loop playsinline preload="none" poster="v/g-proof.jpg" data-fx-src="v/g-proof.mp4" aria-hidden="true"></video></div>
+    <div class="wrap">
+      <span class="eyebrow">Proof, not promises</span>
+      <h2 id="proof-title">We test like a city <span class="hl">depends on it.</span></h2>
+      <div class="pgrid">
+        <div><b>3.17<small>M</small></b><span>API calls in one day of testing with Populace</span></div>
+        <div><b>0</b><span>API failures across those 3.17 million calls</span></div>
+        <div><b>150<small>/150</small></b><span>attacks on the database rules in testing, all blocked</span></div>
+        <div><b>3<small> defects</small></b><span>found in our own app by Populace’s first run, in three and a half minutes</span></div>
+      </div>
+      <a class="btn btn-primary" href="test-report.html">Read the full test report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+      <p class="pnote">Stock footage, shown for mood. Figures from our published test report.</p>
     </div>
   </section>
 
@@ -310,10 +329,10 @@
 
   <!-- contact -->
   <section id="contact" class="navy contact">
-    <div class="bgvid"><video muted loop playsinline preload="none" poster="v/street-night.jpg" data-fx-src="v/street-night.mp4" aria-hidden="true"></video></div>
+    <div class="bgvid"><video muted loop playsinline preload="none" poster="v/g-close.jpg" data-fx-src="v/g-close.mp4" aria-hidden="true"></video></div>
     <div class="wrap">
       <span class="eyebrow rv">Contact</span>
-      <h2 class="rv">Partner with <span class="hl">Gigzen.</span></h2>
+      <h2 class="gz-close">Let’s build what <span class="hl">moves cities.</span></h2>
       <p class="lede rv">Building a platform that many people use at once, testing at scale with Populace,
         or developing a service for a city or a state? Tell us about it.</p>
       <div class="cta rv">
@@ -428,5 +447,6 @@
 })();
 </script>
 <script src="fx.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script><script src="gz-motion.js" defer></script>
 </body>
 </html>
