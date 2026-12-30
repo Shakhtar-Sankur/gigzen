@@ -1,6 +1,6 @@
 # Gigzen — website
 
-Gigzen works in three wings: **Gigzen Mobility** (Waggle), **Gigzen Labs** (Populace) and **Gigzen Civic** (technology for cities and states). Logo files are in [`brand/`](brand/).
+Gigzen works in three divisions: **Gigzen Mobility** (Waggle), **Gigzen Labs** (Populace) and **Gigzen Civic** (technology for cities and states). Logo files are in [`brand/`](brand/).
 
 Static site. No build step, no dependencies.
 
